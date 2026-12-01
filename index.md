@@ -1,24 +1,24 @@
-
 ---
+
 layout: about
 title: about
 permalink: /index.html
 subtitle: Undergraduate at Sungkyunkwan University
 
 profile:
-  align: right
-  image:
-  image_circular: false
-  more_info:
+align: right
+image:
+image_circular: false
+more_info:
 
 selected_papers: false
 social: true
 
 announcements:
-  enabled: false
+enabled: false
 
 latest_posts:
-  enabled: false
+enabled: false
 ---
 
 ## About
@@ -28,6 +28,7 @@ I am an undergraduate student at Sungkyunkwan University, majoring in Library an
 ## Education
 
 **Sungkyunkwan University**
+
 - Library and Information Science
 - Computer Science and Engineering (Double Major)
 
