@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://reguregu.github.io/sitemap.xml
