@@ -23,7 +23,7 @@ enabled: false
 
 ## About
 
-I am an undergraduate student at Sungkyunkwan University, majoring in Library and Information Scienceㅣ and Computer Science and Engineering.
+I am an undergraduate student at Sungkyunkwan University, majoring in Library and Information Science and Computer Science and Engineering.
 
 ## Education
 
